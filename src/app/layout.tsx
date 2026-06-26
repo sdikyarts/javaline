@@ -10,9 +10,9 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Luminia — Fine Art Marketplace",
+  title: "Javaline — Galeri & Marketplace Seni Rupa",
   description:
-    "Discover and collect extraordinary original artworks from the world's most exciting artists.",
+    "Temukan dan koleksi karya seni orisinal dari seniman-seniman terbaik Indonesia.",
 };
 
 export default function RootLayout({

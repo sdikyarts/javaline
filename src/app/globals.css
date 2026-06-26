@@ -2,20 +2,16 @@
 
 @theme inline {
   --font-sans: var(--font-jakarta-sans);
-  --color-ink: #0d0b18;
-  --color-canvas: #f8f4ee;
-  --color-gold: #b8962e;
-  --color-gold-light: #d4b04a;
-  --color-surface: #1a1830;
-  --color-muted: #7a7570;
-}
-
-:root {
-  --background: #f8f4ee;
-  --foreground: #0d0b18;
+  --color-linen: #f7f3ee;
+  --color-ink: #1a140e;
+  --color-rust: #c84b1e;
+  --color-rust-light: #e05a28;
+  --color-cream: #ede5d8;
+  --color-muted: #8a7a6a;
+  --color-surface: #f0e8da;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: #f7f3ee;
+  color: #1a140e;
 }
